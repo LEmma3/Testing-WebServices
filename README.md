@@ -22,9 +22,9 @@ https://restful-booker.herokuapp.com/apidoc/index.html
 
 The project leverages the following dependencies configured within your `package.json`:
 
-*   **Mocha (`^11.7.6`)**: The primary test framework running asynchronous test suites inside the Node.js environment.
-*   **Chai (`^6.2.2`)**: An assertion library providing `expect` / `should` / `assert` BDD/TDD assertions.
-*   **ECMAScript Modules (ESM)**: Enabled via `"type": "module"` to allow clean, modern modern syntax variations like `import`/`export` natively without transpilers like Babel.
+*   **Mocha (`^11.7.6`)**
+*   **Chai (`^6.2.2`)**
+*   **ECMAScript Modules (ESM)**
 
 ## 2. Installation Steps
 
@@ -32,7 +32,7 @@ Follow these instructions to spin up the automation test suite locally:
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/LEmma3/Testing-WebServices.git](https://github.com/LEmma3/Testing-WebServices.git)
+    git clone https://github.com/LEmma3/Testing-WebServices.git
     cd Testing-WebServices
     ```
 
