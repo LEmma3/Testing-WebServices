@@ -1,0 +1,25 @@
+{
+  "name": "testing-webservices",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LEmma3/Testing-WebServices.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/LEmma3/Testing-WebServices/issues"
+  },
+  "homepage": "https://github.com/LEmma3/Testing-WebServices#readme",
+  "dependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.6"
+  }
+}
